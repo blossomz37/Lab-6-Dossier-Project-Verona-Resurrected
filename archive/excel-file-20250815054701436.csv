@@ -1,0 +1,27 @@
+﻿Chapters,Blueprint Name,Planning Model,Writing Model,Description,Is Active,Genres,Tokens
+30,Blackberry Monster Fumble,Gemini 2.5 Pro,Gemini 2.5 Pro,Quirky paranormal rom‑com with lovable mishaps.,TRUE,"Paranormal Romance, Romantic Comedy",2
+30,Blackberry Monster Fumble,Sonnet 3.7,Sonnet 3.7,Quirky paranormal rom‑com with lovable mishaps.,TRUE,"Paranormal Romance, Romantic Comedy",2
+20,Buttercup Promise,Sonnet 3.7,Sonnet 3.7,"Tender, heartfelt romance built on promises and devotion.",TRUE,Romance,1
+20,Champagne Wishes,o3,Gemini 2.5 Pro,"Aspirational, sparkling romance of ambition and allure.",TRUE,Romance,1
+20,Champagne Wishes,o3,Grok 3,"Aspirational, sparkling romance of ambition and allure.",TRUE,Romance,1
+20,Champagne Wishes,o3,Sonnet 3.7,"Aspirational, sparkling romance of ambition and allure.",TRUE,Romance,1
+20,Cinnamon Hexed Hearts,o3,Gemini 2.5 Pro,Sweet paranormal romance with playful magic and mischief.,TRUE,Paranormal Romance,1
+20,Cinnamon Hexed Hearts,o3,Sonnet 3.7,Sweet paranormal romance with playful magic and mischief.,TRUE,Paranormal Romance,1
+20,Emerald Crown Codex,o3,Sonnet 3.7,"Epic fantasy with royal intrigue, prophecies, and high-stakes journeys.",TRUE,Fantasy,1
+20,Lavender Scone,Sonnet 3.7,Sonnet 3.7,Historical cozy mystery with charming clues and a witty sleuth.,TRUE,Cozy Mystery,1
+20,Locker Room Love,Gemini 2.5 Pro,Sonnet 3.7,"Sports romance of rivalry, camaraderie, and chemistry.",TRUE,"Romance, Sports Romance",1
+20,Locker Room Love,Grok 4,Grok 4,"Sports romance of rivalry, camaraderie, and chemistry.",TRUE,"Romance, Sports Romance",1
+20,Locker Room Love,o3,Sonnet 3.7,"Sports romance of rivalry, camaraderie, and chemistry.",TRUE,"Romance, Sports Romance",1
+20,Lost Lantern Odyssey,o3,Gemini 2.5 Pro,High-stakes action–adventure of epic quests and ancient mysteries.,TRUE,Action & Adventure,1
+20,Midnight Marshmallow Haunt,GPT 4.0,Sonnet 3.7,Cozy horror balancing gentle chills with emotional warmth.,TRUE,Horror,1
+20,Open Canvas,AION,AION,"Flexible, genre-neutral scaffolding for custom stories.",TRUE,Genre-Neutral,1
+20,Open Canvas,o3,Gemini 2.5 Pro,"Flexible, genre-neutral scaffolding for custom stories.",TRUE,Genre-Neutral,1
+20,Open Canvas,o3,Sonnet 3.7,"Flexible, genre-neutral scaffolding for custom stories.",TRUE,Genre-Neutral,1
+20,Ruthless Vows,o3,Sonnet 3.7,"Intense romance with oaths, betrayal, and redemption.",TRUE,Romance,1
+20,Ruthless Vows,o3 (Ch1),Grok 3,"Intense romance with oaths, betrayal, and redemption.",TRUE,Romance,1
+20,Smoke & Mirrors,o3,Sonnet 3.7,"Mystery/thriller of secrets, deception, and clever reveals.",TRUE,"Mystery, Thriller",1
+20,Tangerine Heartstrings,o3,GPT 4.1,"Vivid, emotive romance about bold connection.",TRUE,Romance,1
+20,Tangerine Heartstrings,o3,Gemini 2.5 Pro,"Vivid, emotive romance about bold connection.",TRUE,Romance,1
+20,Tangerine Heartstrings,o3,Sonnet 3.7,"Vivid, emotive romance about bold connection.",TRUE,Romance,1
+20,Thistledown Cottage,Gemini 2.5 Pro,Sonnet 3.7,"Cozy fantasy of gentle magic, found family, and everyday wonder.",TRUE,"Cozy Fantasy, Fantasy",1
+20,Waffle & Wit,o3,Sonnet 3.7,"Lighthearted stories with humor, banter, and charm.",TRUE,"Cozy Mystery, Romance",1
